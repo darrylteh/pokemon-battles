@@ -1,0 +1,2 @@
+# Pokemon Battles
+A turn-based battle simulator featuring over 70 unique Pokemon, each with distinct stats. This game leverages carefully chosen data structures to ensure efficient performance and clean, maintainable code architecture.
